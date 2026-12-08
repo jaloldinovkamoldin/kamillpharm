@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEDI LIFE PHARMACY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    <span class="logo-icon">✚</span>
+    <span>MEDI<span class="green">LIFE</span><small>PHARMACY</small></span>
+  </a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navbar">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#catalog">Dorilar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#returns">Qaytarish</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="theme-btn" id="themeBtn">☾</button>
+    <button class="cart-btn" id="cartOpen">
+      Savatcha <span id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">✦ SOG‘LIQ — ENG KATTA BOYLIGINGIZ</span>
+    <h1>Sog‘lig‘ingizga <em>e’tibor</em> bilan.</h1>
+    <p>Dori vositalari va salomatlik mahsulotlari katalogi. Mahsulotlar haqida ma’lumotlarni bir joyda toping.</p>
+    <a href="#catalog" class="main-btn">Katalogni ko‘rish ↗</a>
+    <div class="hero-numbers">
+      <div><b>100+</b><small>Mahsulot</small></div>
+      <div><b>24/7</b><small>Onlayn katalog</small></div>
+      <div><b>UZ</b><small>Mahalliy katalog</small></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="hero-circle"></div>
+    <div class="medicine-box">
+      <span>✚</span>
+      <small>CARE & WELLNESS</small>
+      <h2>HEALTH<br>FIRST</h2>
+      <p>Har kuni salomatlik sari</p>
+      <div class="pills"><i></i><i></i><i></i></div>
+    </div>
+    <div class="floating-card">✦ Sog‘lig‘ingizni asrang</div>
+  </div>
+</section>
+
+<div class="benefits">
+  <span>✦ Mahsulotlar katalogi</span>
+  <span>✦ Qulay qidiruv</span>
+  <span>✦ Buyurtma va qaytarish so‘rovi</span>
+</div>
+
+<section class="catalog section" id="catalog">
+  <div class="section-title">
+    <div>
+      <span class="tag dark-tag">MAHSULOTLAR</span>
+      <h2>Dori vositalari <em>katalogi</em></h2>
+      <p>Kerakli mahsulotni qidiring va yo‘nalish bo‘yicha tanlang.</p>
+    </div>
+    <div class="product-count"><b id="productCount">0</b><small>mahsulot</small></div>
+  </div>
+
+  <div class="filters">
+    <input id="searchInput" type="search" placeholder="⌕ Dori nomini qidiring...">
+    <select id="categorySelect">
+      <option value="all">Barcha kategoriyalar</option>
+      <option>Kapsulalar</option>
+      <option>Tomchilar</option>
+      <option>Spreylar</option>
+      <option>Vitaminlar</option>
+      <option>Eritmalar</option>
+      <option>Kukunlar</option>
+      <option>Boshqa</option>
+    </select>
+    <select id="sortSelect">
+      <option value="default">Saralash</option>
+      <option value="low">Arzon narx</option>
+      <option value="high">Qimmat narx</option>
+      <option value="az">A–Z</option>
+    </select>
+  </div>
+
+  <div class="notice">
+    <b>Diqqat:</b> tavsiflar umumiy ma’lumot uchun. Dori vositasini qo‘llashdan oldin shifokor yoki farmatsevt bilan maslahatlashing.
+  </div>
+
+  <div class="products" id="products"></div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-icon">✚</div>
+  <div>
+    <span class="tag">MEDI LIFE PHARMACY</span>
+    <h2>Ma’lumotli tanlov — <em>mas’uliyatli tanlov.</em></h2>
+    <p>Saytdagi ma’lumotlar tanishuv uchun berilgan. Dori vositalarini faqat yo‘riqnoma va mutaxassis tavsiyasiga muvofiq qo‘llang.</p>
+  </div>
+  <a class="outline-btn" href="https://mpa.uz/en/service/drugs" target="_blank">Rasmiy reyestr ↗</a>
+</section>
+
+<section class="returns section" id="returns">
+  <div class="section-title">
+    <div>
+      <span class="tag dark-tag">MIJOZLAR XIZMATI</span>
+      <h2>Dorini qaytarish <em>so‘rovi</em></h2>
+      <p>Qaytarish bo‘yicha murojaatingizni yuboring.</p>
+    </div>
+  </div>
+
+  <div class="return-layout">
+    <div class="return-info">
+      <div class="return-symbol">↶</div>
+      <h3>Qaytarish tartibi</h3>
+      <p>Dori vositalarini qaytarish va almashtirish qonunchilik bilan cheklangan bo‘lishi mumkin. Har bir murojaat alohida ko‘rib chiqiladi.</p>
+      <ul>
+        <li>Buyurtma raqamini kiriting.</li>
+        <li>Mahsulot nomini ko‘rsating.</li>
+        <li>Qaytarish sababini tushuntiring.</li>
+      </ul>
+    </div>
+
+    <form id="returnForm" class="form-card">
+      <label>Buyurtma raqami
+        <input name="order" required placeholder="ML-000123">
+      </label>
+      <label>Telefon raqami
+        <input name="phone" required placeholder="+998 90 123 45 67">
+      </label>
+      <label>Dori nomi
+        <input name="medicine" required placeholder="Dori nomi">
+      </label>
+      <label>Qaytarish sababi
+        <select name="reason" required>
+          <option value="">Sababni tanlang</option>
+          <option>Noto‘g‘ri mahsulot berilgan</option>
+          <option>Mahsulot shikastlangan</option>
+          <option>Buyurtma bilan bog‘liq muammo</option>
+          <option>Boshqa</option>
+        </select>
+      </label>
+      <label>Qo‘shimcha izoh
+        <textarea name="details" rows="4" placeholder="Izohingiz..."></textarea>
+      </label>
+      <button class="main-btn" type="submit">So‘rov yuborish ↗</button>
+      <small>So‘rov yuborilishi qaytarish tasdiqlanganini anglatmaydi.</small>
+    </form>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div>
+    <span class="tag dark-tag">ALOQA</span>
+    <h2>Savolingiz bormi?</h2>
+    <p>Mahsulotlar va buyurtmalar bo‘yicha biz bilan bog‘laning.</p>
+  </div>
+  <a href="mailto:info@medilife.uz">info@medilife.uz ↗</a>
+</section>
+
+<footer>
+  <a href="#home" class="logo">
+    <span class="logo-icon">✚</span>
+    <span>MEDI<span class="green">LIFE</span><small>PHARMACY</small></span>
+  </a>
+  <p>© 2026 MEDI LIFE PHARMACY</p>
+  <a href="#home">Yuqoriga ↑</a>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="drawer-header">
+    <h2>Savatcha</h2>
+    <button id="cartClose">✕</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="drawer-bottom">
+    <div class="total"><span>Jami:</span><b id="cartTotal">0 so‘m</b></div>
+    <button class="main-btn" id="checkoutBtn">Buyurtma berish ↗</button>
+  </div>
+</aside>
+
+<div class="modal" id="orderModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h2>Buyurtma berish</h2>
+    <form id="orderForm">
+      <label>Ismingiz<input name="name" required placeholder="Ism familiya"></label>
+      <label>Telefon<input name="phone" required placeholder="+998 ..."></label>
+      <label>Manzil<input name="address" required placeholder="Yetkazish manzili"></label>
+      <button class="main-btn">Buyurtmani tasdiqlash</button>
+    </form>
+    <small>Demo rejim: haqiqiy buyurtma yuborilmaydi.</small>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
